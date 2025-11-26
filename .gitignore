@@ -1,0 +1,10 @@
+*.o
+*.a
+*.so
+*.dSYM/
+*.swp
+*~
+.DS_Store
+a.out
+*.exe
+build/
